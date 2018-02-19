@@ -13,6 +13,9 @@ Our goal for this round of Beta Testing is to test gameplay elements for smooth 
 
 ## Instructions for Installing the Game on PC
 * Download the file from this link: [Windows Build](https://drive.google.com/open?id=1wBfMIl2kCLAqoexqSvdERsaCyQNDdIfg)
+* Extract the File.
+* Run the Game by clicking on "Default Windows desktop 64-bit.exe"
+* Select your desired Graphics Settings
 
 # Gameplay
 
@@ -45,7 +48,8 @@ Feedback will be measured actively:
 EX: How many mistakes happen before the user accomplishes their goal? do any major game breaking/glaring bugs present themselves?
 
 ## Beta Testing Questions
-1. Is the game too challenging or is the game too easy?
-2. Does any character feel more powerful than another?
-3. Does the game play feel too short (or too long)?
-4. Are the characters engaging (do you feel immersed)?
+1. What was the experience like joining a networked game with your desired character?
+2. Is the game too challenging or is the game too easy?
+3. Does any character feel more powerful than another?
+4. Does the game play feel too short (or too long)?
+5. Are the characters engaging (do you feel immersed)?
