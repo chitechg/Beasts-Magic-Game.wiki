@@ -9,7 +9,16 @@ Our goal for this round of Beta Testing is to test gameplay elements for smooth 
 
 ## Instructions for Installing the Game for Mobile [Android]
 * Download the file from this link: [Android Build](https://drive.google.com/open?id=1zSEDhkGTSsvgbItJMLsqOsuJrWLA5SYK)
-* Install Game (Be sure to enable unknown publishers)
+* Install Game (Be sure to enable unknown publishers and USB Debugging)
+### If you need to enable Developer mode...
+Preparing your Android device
+Next, we need to enable developer mode on our Android devices - this gives you access to various options related to building and debugging, and lets you test the game on your device.
+
+On your Android device, navigate to Settings > About phone or Settings > About tablet.
+
+Scroll to the bottom and then tap Build number seven times. A popup will appear, confirming that you are now a developer.
+
+Now navigate to Settings > Developer options > Debugging and enable USB debugging.
 
 ## Instructions for Installing the Game on PC
 * Download the file from this link: [Windows Build](https://drive.google.com/open?id=1wBfMIl2kCLAqoexqSvdERsaCyQNDdIfg)
@@ -46,6 +55,9 @@ Our goal for this round of Beta Testing is to test gameplay elements for smooth 
 Testers will take turns playing each other in online matches. The results of each match will be recorded to check for balance.
 Feedback will be measured actively: 
 EX: How many mistakes happen before the user accomplishes their goal? do any major game breaking/glaring bugs present themselves?
+
+## [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSeZDZXdyZgZM_PSXPgvEnkOSQqSNGzWyWVyLy2X4MRoIsmQJw/viewform?usp=sf_link)
+Please complete the form above as many times as you need to!
 
 ## Beta Testing Questions
 1. What was the experience like joining a networked game with your desired character?
