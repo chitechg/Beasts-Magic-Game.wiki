@@ -8,7 +8,7 @@ Our goal for this round of Beta Testing is to test gameplay elements for smooth 
 # Installation
 
 ## Instructions for Installing the Game for Mobile [Android]
-* Download the file from this link:[Android Build](https://drive.google.com/open?id=1zSEDhkGTSsvgbItJMLsqOsuJrWLA5SYK)
+* Download the file from this link: [Android Build](https://drive.google.com/open?id=1zSEDhkGTSsvgbItJMLsqOsuJrWLA5SYK)
 * Install Game (Be sure to enable unknown publishers)
 
 ## Instructions for Installing the Game on PC
