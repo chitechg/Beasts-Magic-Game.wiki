@@ -5,14 +5,17 @@ This game is a mobile 3D fighter/brawler, designed to play with 3 buttons and mo
 ## Our Goal:
 Our goal for this round of Beta Testing is to test gameplay elements for smooth gameplay and balance. We are not considering demographic data beyond general age info and familiarity with video games.
 
+## Please Note:
+Due to the number of Android devices available, we are testing with PC's as well.
+Also, audio has been disabled.
+
 # Installation
 
 ## Instructions for Installing the Game for Mobile [Android]
 * Download the file from this link: [Android Build](https://drive.google.com/open?id=1zSEDhkGTSsvgbItJMLsqOsuJrWLA5SYK)
 * Install Game (Be sure to enable unknown publishers and USB Debugging)
 ### If you need to enable Developer mode...
-Preparing your Android device
-Next, we need to enable developer mode on our Android devices - this gives you access to various options related to building and debugging, and lets you test the game on your device.
+If you need to enable developer mode on our Android devices - this gives you access to various options related to building and debugging, and lets you test the game on your device.
 
 On your Android device, navigate to Settings > About phone or Settings > About tablet.
 
