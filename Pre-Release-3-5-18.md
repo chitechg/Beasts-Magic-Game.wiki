@@ -12,7 +12,7 @@ Also, audio has been disabled.
 # Installation
 
 ## Instructions for Installing the Game for Mobile [Android]
-* Download the file from this link: [Android Build](https://drive.google.com/open?id=1zSEDhkGTSsvgbItJMLsqOsuJrWLA5SYK)
+* Download the file from this link: [Android Build](https://drive.google.com/file/d/1wQicRRWRCnUvfcKOw0M0V2BziURE5yQs/view?usp=sharing)
 * Install Game (Be sure to enable unknown publishers and USB Debugging)
 ### If you need to enable Developer mode...
 If you need to enable developer mode on our Android devices - this gives you access to various options related to building and debugging, and lets you test the game on your device.
@@ -24,7 +24,7 @@ Scroll to the bottom and then tap Build number seven times. A popup will appear,
 Now navigate to Settings > Developer options > Debugging and enable USB debugging.
 
 ## Instructions for Installing the Game on PC
-* Download the file from this link: [Windows Build](https://drive.google.com/open?id=1wBfMIl2kCLAqoexqSvdERsaCyQNDdIfg)
+* Download the file from this link: [Windows Build](https://drive.google.com/file/d/19skFwH_mW1X2n9NRRTkaCmI21fT8S0Wm/view?usp=sharing)
 * Extract the File.
 * Run the Game by clicking on "Default Windows desktop 64-bit.exe"
 * Select your desired Graphics Settings
