@@ -42,7 +42,7 @@ Now navigate to Settings > Developer options > Debugging and enable USB debuggin
 * Block Button
    * Has it's own health meter/can break
 
-## Controls [PC Testing]
+## Controls [PC & Mac Testing]
 * Move with WASD.
 * Light Attack Button (Mouse Click)
    * Beast: Light Melee Attack
@@ -52,19 +52,3 @@ Now navigate to Settings > Developer options > Debugging and enable USB debuggin
    * Mage: Heavy Ranged Attack
 * Block Button (Mouse Click)
    * Has it's own health meter/can break
-
-# Beta Test
-## Beta Testing Method:
-Testers will take turns playing each other in online matches. The results of each match will be recorded to check for balance.
-Feedback will be measured actively: 
-EX: How many mistakes happen before the user accomplishes their goal? do any major game breaking/glaring bugs present themselves?
-
-## [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSeZDZXdyZgZM_PSXPgvEnkOSQqSNGzWyWVyLy2X4MRoIsmQJw/viewform?usp=sf_link)
-Please complete the form above as many times as you need to!
-
-## Beta Testing Questions
-1. What was the experience like joining a networked game with your desired character?
-2. Is the game too challenging or is the game too easy?
-3. Does any character feel more powerful than another?
-4. Does the game play feel too short (or too long)?
-5. Are the characters engaging (do you feel immersed)?
